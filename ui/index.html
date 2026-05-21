@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cycle Configurator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Cycle Price Configurator</h1>
+
+    <label>Frame</label>
+    <select id="frame">
+        <option value="1200">Steel Frame</option>
+        <option value="2000">Aluminium Frame</option>
+    </select>
+
+    <label>Tyre</label>
+    <select id="tyre">
+        <option value="230">Tubeless Tyre</option>
+        <option value="180">Standard Tyre</option>
+    </select>
+
+    <button onclick="calculate()">Calculate Price</button>
+
+    <h2 id="total">Total: ₹0</h2>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
